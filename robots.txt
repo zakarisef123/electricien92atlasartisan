@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hauts-de-seine-electricien.atlas-artisans.com/sitemap.xml
